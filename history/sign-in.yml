@@ -1,7 +1,7 @@
 url: https://api.attorneyhub.com/users/login
-status: down
-code: 503
-responseTime: 247
-lastUpdated: 2026-12-16T22:21:51.887Z
+status: up
+code: 200
+responseTime: 944
+lastUpdated: 2026-12-16T22:41:04.606Z
 startTime: 2026-10-29T03:06:05.978Z
 generator: Upptime <https://github.com/upptime/upptime>
