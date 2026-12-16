@@ -1,7 +1,7 @@
 url: https://api.attorneyhub.com/health/ready
-status: degraded
-code: 503
-responseTime: 245
-lastUpdated: 2026-12-16T22:20:58.490Z
+status: up
+code: 200
+responseTime: 271
+lastUpdated: 2026-12-16T22:40:50.987Z
 startTime: 2026-10-29T03:05:10.078Z
 generator: Upptime <https://github.com/upptime/upptime>
