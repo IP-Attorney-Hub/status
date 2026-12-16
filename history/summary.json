@@ -28,7 +28,7 @@
     "uptime": "89.24%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "88.69%",
+    "uptimeMonth": "88.74%",
     "uptimeYear": "89.24%",
     "time": 346,
     "timeDay": 421,
@@ -188,20 +188,20 @@
     "url": "https://api.attorneyhub.com/users/login",
     "icon": "https://icons.duckduckgo.com/ip3/api.attorneyhub.com.ico",
     "slug": "sign-in",
-    "status": "down",
-    "uptime": "98.91%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.91%",
+    "status": "up",
+    "uptime": "98.89%",
+    "uptimeDay": "98.72%",
+    "uptimeWeek": "99.82%",
+    "uptimeMonth": "99.96%",
+    "uptimeYear": "98.89%",
     "time": 324,
-    "timeDay": 166,
-    "timeWeek": 308,
-    "timeMonth": 343,
+    "timeDay": 207,
+    "timeWeek": 305,
+    "timeMonth": 341,
     "timeYear": 324,
     "dailyMinutesDown": {
       "2026-10-29": 754,
-      "2026-12-16": 0
+      "2026-12-16": 19
     }
   }
 ]
