@@ -194,21 +194,21 @@
     "url": "https://api.attorneyhub.com/users/login",
     "icon": "https://icons.duckduckgo.com/ip3/api.attorneyhub.com.ico",
     "slug": "sign-in",
-    "status": "down",
+    "status": "up",
     "uptime": "98.94%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "99.62%",
-    "uptimeMonth": "99.91%",
+    "uptimeDay": "99.56%",
+    "uptimeWeek": "99.56%",
+    "uptimeMonth": "99.90%",
     "uptimeYear": "98.94%",
     "time": 329,
-    "timeDay": 194,
+    "timeDay": 243,
     "timeWeek": 337,
-    "timeMonth": 351,
+    "timeMonth": 350,
     "timeYear": 329,
     "dailyMinutesDown": {
       "2026-10-29": 754,
       "2026-12-16": 38,
-      "2026-12-20": 0
+      "2026-12-20": 6
     }
   }
 ]
